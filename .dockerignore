@@ -2,7 +2,9 @@ node_modules
 dist
 .git
 .gitignore
+CLAUDE.md
 verification
+scripts
 *.log
 .DS_Store
 npm-debug.log*

@@ -1,1938 +1,1657 @@
 {
-  "generatedAt": "2026-12-12T04:33:35.359Z",
+  "generatedAt": "2026-12-12T06:46:22.789Z",
   "appUrl": "http://127.0.0.1:4173/",
   "browser": "Playwright Chromium (headless), viewport 800x680, CPU throttling x4",
-  "blockMs": 420,
-  "totalChecks": 76,
-  "passedChecks": 76,
+  "totalChecks": 109,
+  "passedChecks": 109,
   "failedChecks": 0,
   "scenarios": [
     {
-      "scenario": "main-before",
-      "ok": true
-    },
-    {
-      "scenario": "main-after",
-      "ok": true
-    },
-    {
-      "scenario": "window28",
+      "scenario": "stepwise",
       "ok": true,
-      "domRows": [
+      "results": [
         {
-          "beat": 64,
-          "bar": 17,
-          "b": 1,
-          "t": 960.0000000000009,
-          "kind": "advance"
+          "i": 0,
+          "key": "5-20@+0",
+          "total": 415,
+          "resources": {
+            "sessionFed": 533,
+            "retained": 533,
+            "reused": 533,
+            "rejected": 0,
+            "byKind": {
+              "first-full": {
+                "actions": 2,
+                "fed": 533,
+                "reused": 533
+              }
+            }
+          },
+          "readMs": 263
         },
         {
-          "beat": 65,
-          "bar": 17,
-          "b": 2,
-          "t": 1199.9999999999995,
-          "kind": "advance"
+          "i": 1,
+          "key": "5-20@+2",
+          "total": 375,
+          "resources": {
+            "sessionFed": 577,
+            "retained": 577,
+            "reused": 979,
+            "rejected": 0,
+            "byKind": {
+              "first-full": {
+                "actions": 2,
+                "fed": 533,
+                "reused": 533
+              },
+              "retune": {
+                "actions": 1,
+                "fed": 44,
+                "reused": 446
+              }
+            }
+          },
+          "readMs": 248
         },
         {
-          "beat": 66,
-          "bar": 17,
-          "b": 3,
-          "t": 1439.999999999999,
-          "kind": "advance"
+          "i": 2,
+          "key": "5-20@-3",
+          "total": 388,
+          "resources": {
+            "sessionFed": 632,
+            "retained": 632,
+            "reused": 1425,
+            "rejected": 0,
+            "byKind": {
+              "first-full": {
+                "actions": 2,
+                "fed": 533,
+                "reused": 533
+              },
+              "retune": {
+                "actions": 2,
+                "fed": 99,
+                "reused": 892
+              }
+            }
+          },
+          "readMs": 248
         },
         {
-          "beat": 67,
-          "bar": 17,
-          "b": 4,
-          "t": 1679.999999999999,
-          "kind": "advance"
+          "i": 3,
+          "key": "17-32@-3",
+          "total": 398,
+          "resources": {
+            "sessionFed": 674,
+            "retained": 674,
+            "reused": 1889,
+            "rejected": 0,
+            "byKind": {
+              "first-full": {
+                "actions": 2,
+                "fed": 533,
+                "reused": 533
+              },
+              "retune": {
+                "actions": 2,
+                "fed": 99,
+                "reused": 892
+              },
+              "move-window": {
+                "actions": 1,
+                "fed": 42,
+                "reused": 464
+              }
+            }
+          },
+          "readMs": 253
         },
         {
-          "beat": 68,
-          "bar": 18,
-          "b": 1,
-          "t": 1920.0000000000005,
-          "kind": "advance"
+          "i": 4,
+          "key": "65-80@-3",
+          "total": 390,
+          "resources": {
+            "sessionFed": 728,
+            "retained": 728,
+            "reused": 2340,
+            "rejected": 0,
+            "byKind": {
+              "first-full": {
+                "actions": 2,
+                "fed": 533,
+                "reused": 533
+              },
+              "retune": {
+                "actions": 2,
+                "fed": 99,
+                "reused": 892
+              },
+              "move-window": {
+                "actions": 2,
+                "fed": 96,
+                "reused": 915
+              }
+            }
+          },
+          "readMs": 246
         },
         {
-          "beat": 69,
-          "bar": 18,
-          "b": 2,
-          "t": 2159.9999999999995,
-          "kind": "advance"
+          "i": 5,
+          "key": "65-80@+2",
+          "total": 382,
+          "resources": {
+            "sessionFed": 778,
+            "retained": 778,
+            "reused": 2791,
+            "rejected": 0,
+            "byKind": {
+              "first-full": {
+                "actions": 2,
+                "fed": 533,
+                "reused": 533
+              },
+              "retune": {
+                "actions": 3,
+                "fed": 149,
+                "reused": 1343
+              },
+              "move-window": {
+                "actions": 2,
+                "fed": 96,
+                "reused": 915
+              }
+            }
+          },
+          "readMs": 249
         },
         {
-          "beat": 70,
-          "bar": 18,
-          "b": 3,
-          "t": 2399.999999999998,
-          "kind": "advance"
+          "i": 6,
+          "key": "5-20@+2",
+          "total": 375,
+          "resources": {
+            "sessionFed": 778,
+            "retained": 778,
+            "reused": 3281,
+            "rejected": 0,
+            "byKind": {
+              "first-full": {
+                "actions": 2,
+                "fed": 533,
+                "reused": 533
+              },
+              "retune": {
+                "actions": 3,
+                "fed": 149,
+                "reused": 1343
+              },
+              "move-window": {
+                "actions": 3,
+                "fed": 96,
+                "reused": 1405
+              }
+            }
+          },
+          "readMs": 243
         },
         {
-          "beat": 71,
-          "bar": 18,
-          "b": 4,
-          "t": 2639.999999999999,
-          "kind": "advance"
+          "i": 7,
+          "key": "17-32@+2",
+          "total": 377,
+          "resources": {
+            "sessionFed": 811,
+            "retained": 811,
+            "reused": 3736,
+            "rejected": 0,
+            "byKind": {
+              "first-full": {
+                "actions": 2,
+                "fed": 533,
+                "reused": 533
+              },
+              "retune": {
+                "actions": 3,
+                "fed": 149,
+                "reused": 1343
+              },
+              "move-window": {
+                "actions": 4,
+                "fed": 129,
+                "reused": 1860
+              }
+            }
+          },
+          "readMs": 243
         },
         {
-          "beat": 72,
-          "bar": 19,
-          "b": 1,
-          "t": 2880,
-          "kind": "advance"
-        },
-        {
-          "beat": 73,
-          "bar": 19,
-          "b": 2,
-          "t": 3119.999999999998,
-          "kind": "advance"
-        },
-        {
-          "beat": 74,
-          "bar": 19,
-          "b": 3,
-          "t": 3359.999999999999,
-          "kind": "advance"
-        },
-        {
-          "beat": 75,
-          "bar": 19,
-          "b": 4,
-          "t": 3600,
-          "kind": "advance"
-        },
-        {
-          "beat": 76,
-          "bar": 20,
-          "b": 1,
-          "t": 3839.999999999999,
-          "kind": "advance"
-        },
-        {
-          "beat": 77,
-          "bar": 20,
-          "b": 2,
-          "t": 4080,
-          "kind": "advance"
-        },
-        {
-          "beat": 78,
-          "bar": 20,
-          "b": 3,
-          "t": 4319.999999999999,
-          "kind": "advance"
-        },
-        {
-          "beat": 79,
-          "bar": 20,
-          "b": 4,
-          "t": 4559.999999999999,
-          "kind": "advance"
-        },
-        {
-          "beat": 80,
-          "bar": 21,
-          "b": 1,
-          "t": 4800,
-          "kind": "advance"
-        },
-        {
-          "beat": 81,
-          "bar": 21,
-          "b": 2,
-          "t": 5039.999999999999,
-          "kind": "advance"
-        },
-        {
-          "beat": 82,
-          "bar": 21,
-          "b": 3,
-          "t": 5280,
-          "kind": "advance"
-        },
-        {
-          "beat": 83,
-          "bar": 21,
-          "b": 4,
-          "t": 5520,
-          "kind": "advance"
-        },
-        {
-          "beat": 84,
-          "bar": 22,
-          "b": 1,
-          "t": 5759.999999999999,
-          "kind": "advance"
-        },
-        {
-          "beat": 85,
-          "bar": 22,
-          "b": 2,
-          "t": 5999.999999999998,
-          "kind": "advance"
-        },
-        {
-          "beat": 86,
-          "bar": 22,
-          "b": 3,
-          "t": 6239.999999999999,
-          "kind": "advance"
-        },
-        {
-          "beat": 87,
-          "bar": 22,
-          "b": 4,
-          "t": 6480,
-          "kind": "advance"
+          "i": 8,
+          "key": "5-20@+0",
+          "total": 415,
+          "resources": {
+            "sessionFed": 811,
+            "retained": 811,
+            "reused": 4269,
+            "rejected": 0,
+            "byKind": {
+              "first-full": {
+                "actions": 2,
+                "fed": 533,
+                "reused": 533
+              },
+              "retune": {
+                "actions": 3,
+                "fed": 149,
+                "reused": 1343
+              },
+              "move-window": {
+                "actions": 5,
+                "fed": 129,
+                "reused": 2393
+              }
+            }
+          },
+          "readMs": 242
         }
-      ]
+      ],
+      "lastRes": {
+        "i": 8,
+        "key": "5-20@+0",
+        "total": 415,
+        "resources": {
+          "sessionFed": 811,
+          "retained": 811,
+          "reused": 4269,
+          "rejected": 0,
+          "byKind": {
+            "first-full": {
+              "actions": 2,
+              "fed": 533,
+              "reused": 533
+            },
+            "retune": {
+              "actions": 3,
+              "fed": 149,
+              "reused": 1343
+            },
+            "move-window": {
+              "actions": 5,
+              "fed": 129,
+              "reused": 2393
+            }
+          }
+        },
+        "readMs": 242
+      }
     },
     {
-      "scenario": "static-scores",
+      "scenario": "rapid",
+      "res": {
+        "sessionFed": 811,
+        "retained": 811,
+        "reused": 9882,
+        "rejected": 0,
+        "byKind": {
+          "first-full": {
+            "actions": 5,
+            "fed": 533,
+            "reused": 2132
+          },
+          "retune": {
+            "actions": 6,
+            "fed": 149,
+            "reused": 2835
+          },
+          "move-window": {
+            "actions": 10,
+            "fed": 129,
+            "reused": 4915
+          }
+        }
+      },
+      "finalReadMs": 6
+    },
+    {
+      "scenario": "actions",
+      "firstFull": {
+        "actions": 1,
+        "fed": 533,
+        "reused": 0
+      },
+      "retune": {
+        "actions": 2,
+        "fed": 99,
+        "reused": 892
+      },
+      "move": {
+        "actions": 2,
+        "fed": 96,
+        "reused": 915
+      },
+      "slowest": 6,
+      "wall": 617
+    },
+    {
+      "scenario": "detail",
       "ok": true
     }
   ],
-  "metrics": {
-    "main-before-blockPlan": {
-      "offsetMs": -80,
-      "durationMs": 420,
-      "armWall": 2087.39999999851,
-      "targetEndAbs": 2181.333333318433,
-      "plannedStartAbs": 2101.333333318433,
-      "delayMs": 13.933333319922895
-    },
-    "main-before-blockActual": {
-      "startAbs": 2101.5999999940395,
-      "endAbs": 2521.5999999940395,
-      "durationMs": 420,
-      "actualDurationMs": 420
-    },
-    "main-before-recordCount": 11,
-    "main-before-vtDelta": {
-      "stReg": 15,
-      "stExec": 10,
-      "siReg": 0,
-      "siExec": 0,
-      "rafReg": 0,
-      "rafExec": 0
-    },
-    "main-before-vtTotalExec": 10,
-    "main-before-chainStats": {
-      "chainRegistered": 14,
-      "chainExecuted": 9,
-      "chainSuperseded": 0,
-      "blockTimersRegistered": 1,
-      "syncCalls": 15
-    },
-    "main-before-openProbe": {
-      "open": true,
-      "rowCount": 5,
-      "lastBeatDom": 64,
-      "lastBeatEngine": 64,
-      "pnow": 2573.2999999970198,
-      "nodeMs": 5
-    },
-    "main-before-actionLog": [
+  "reference": {
+    "ops": [
       {
-        "label": "select-target-16",
-        "selector": "#target",
-        "value": "16",
-        "nodeBefore": 1797049997818,
-        "nodeAfter": 1797049997907
+        "from": 5,
+        "to": 20,
+        "shift": 0,
+        "kind": "first-full",
+        "total": 415,
+        "bar17": 6,
+        "bar65": 2
       },
       {
-        "label": "idle-seek-16",
-        "selector": "#seek",
-        "nodeBefore": 1797049997907,
-        "nodeAfter": 1797049997978
+        "from": 5,
+        "to": 20,
+        "shift": 2,
+        "kind": "retune",
+        "total": 375,
+        "bar17": 2,
+        "bar65": 2
       },
       {
-        "label": "start-bar16-@240",
-        "selector": "#transport",
-        "nodeBefore": 1797049997982,
-        "nodeAfter": 1797049998041
+        "from": 5,
+        "to": 20,
+        "shift": -3,
+        "kind": "retune",
+        "total": 388,
+        "bar17": 2,
+        "bar65": 2
       },
       {
-        "label": "pause-~650",
-        "selector": "#transport",
-        "nodeBefore": 1797049998691,
-        "nodeAfter": 1797049998750
+        "from": 17,
+        "to": 32,
+        "shift": -3,
+        "kind": "move-window",
+        "total": 398,
+        "bar17": 4,
+        "bar65": 2
       },
       {
-        "label": "resume-~320",
-        "selector": "#transport",
-        "nodeBefore": 1797049999071,
-        "nodeAfter": 1797049999116
+        "from": 65,
+        "to": 80,
+        "shift": -3,
+        "kind": "move-window",
+        "total": 390,
+        "bar17": 6,
+        "bar65": 2
       },
       {
-        "label": "period-400",
-        "selector": "#period",
-        "value": "400",
-        "nodeBefore": 1797049999276,
-        "nodeAfter": 1797049999292
+        "from": 65,
+        "to": 80,
+        "shift": 2,
+        "kind": "retune",
+        "total": 382,
+        "bar17": 6,
+        "bar65": 2
       },
       {
-        "label": "open-checklist-at-recovery",
-        "nodeBefore": 1797049999734,
-        "nodeAfter": 1797049999781,
-        "via": "evaluate-click"
+        "from": 5,
+        "to": 20,
+        "shift": 2,
+        "kind": "move-window",
+        "total": 375,
+        "bar17": 2,
+        "bar65": 2
       },
       {
-        "label": "switch-edition-B",
-        "selector": "#edition",
-        "value": "B",
-        "nodeBefore": 1797049999896,
-        "nodeAfter": 1797049999917
+        "from": 17,
+        "to": 32,
+        "shift": 2,
+        "kind": "move-window",
+        "total": 377,
+        "bar17": 4,
+        "bar65": 2
       },
       {
-        "label": "select-target-70",
-        "selector": "#target",
-        "value": "70",
-        "nodeBefore": 1797049999917,
-        "nodeAfter": 1797049999941
-      },
-      {
-        "label": "seek-bar70",
-        "selector": "#seek",
-        "nodeBefore": 1797049999941,
-        "nodeAfter": 1797050000039
-      },
-      {
-        "label": "period-160",
-        "selector": "#period",
-        "value": "160",
-        "nodeBefore": 1797050000179,
-        "nodeAfter": 1797050000197
-      },
-      {
-        "label": "final-pause",
-        "selector": "#transport",
-        "nodeBefore": 1797050000808,
-        "nodeAfter": 1797050000843
+        "from": 5,
+        "to": 20,
+        "shift": 0,
+        "kind": "move-window",
+        "total": 415,
+        "bar17": 6,
+        "bar65": 2
       }
-    ],
-    "main-before-maxRecordTimeErrMs": 0,
-    "main-before-placement": {
-      "offsetSpec": -80,
-      "targetEndAbs": 2181.333333318433,
-      "blockStart": 2101.5999999940395,
-      "blockEnd": 2521.5999999940395,
-      "placementErrMs": 0.3,
-      "actualDuration": 420
-    },
-    "main-before-expectedAtBlockEnd": {
-      "pos": 64.85066666668902,
-      "beat": 64,
-      "bar": 17,
-      "beatInBar": 1
-    },
-    "main-before-recoveryFrameLatencyMs": 19.3,
-    "main-before-checklistReadyLatencyMs": 22.9,
-    "main-before-openOpLagMs": 43.3,
-    "main-before-atOpen": {
-      "pos": 64.95891666670019,
-      "beat": 64,
-      "bar": 17,
-      "beatInBar": 1
-    },
-    "main-before-openBeatCheckableLatencyMs": 22.9,
-    "main-before-highlightLagMs": {
-      "maxLate": 43.9,
-      "maxEarly": 8.7
-    },
-    "main-before-callbackBudget": {
-      "N": 11,
-      "chainExecuted": 9,
-      "chainRegistered": 14,
-      "vtTotalExec": 10,
-      "budget": 30
-    },
-    "main-after-blockPlan": {
-      "offsetMs": 80,
-      "durationMs": 420,
-      "armWall": 2005,
-      "targetEndAbs": 2096.9333333323375,
-      "plannedStartAbs": 2176.9333333323375,
-      "delayMs": 171.9333333323375
-    },
-    "main-after-blockActual": {
-      "startAbs": 2177.7999999970198,
-      "endAbs": 2597.89999999851,
-      "durationMs": 420,
-      "actualDurationMs": 420.1000000014901
-    },
-    "main-after-recordCount": 11,
-    "main-after-vtDelta": {
-      "stReg": 15,
-      "stExec": 10,
-      "siReg": 0,
-      "siExec": 0,
-      "rafReg": 0,
-      "rafExec": 0
-    },
-    "main-after-vtTotalExec": 10,
-    "main-after-chainStats": {
-      "chainRegistered": 14,
-      "chainExecuted": 9,
-      "chainSuperseded": 0,
-      "blockTimersRegistered": 1,
-      "syncCalls": 15
-    },
-    "main-after-openProbe": {
-      "open": true,
-      "rowCount": 6,
-      "lastBeatDom": 65,
-      "lastBeatEngine": 65,
-      "pnow": 2645.5,
-      "nodeMs": 29
-    },
-    "main-after-actionLog": [
-      {
-        "label": "select-target-16",
-        "selector": "#target",
-        "value": "16",
-        "nodeBefore": 1797050001666,
-        "nodeAfter": 1797050001755
-      },
-      {
-        "label": "idle-seek-16",
-        "selector": "#seek",
-        "nodeBefore": 1797050001755,
-        "nodeAfter": 1797050001821
-      },
-      {
-        "label": "start-bar16-@240",
-        "selector": "#transport",
-        "nodeBefore": 1797050001824,
-        "nodeAfter": 1797050001873
-      },
-      {
-        "label": "pause-~650",
-        "selector": "#transport",
-        "nodeBefore": 1797050002523,
-        "nodeAfter": 1797050002581
-      },
-      {
-        "label": "resume-~320",
-        "selector": "#transport",
-        "nodeBefore": 1797050002902,
-        "nodeAfter": 1797050002949
-      },
-      {
-        "label": "period-400",
-        "selector": "#period",
-        "value": "400",
-        "nodeBefore": 1797050003109,
-        "nodeAfter": 1797050003125
-      },
-      {
-        "label": "open-checklist-at-recovery",
-        "nodeBefore": 1797050003726,
-        "nodeAfter": 1797050003743,
-        "via": "evaluate-click"
-      },
-      {
-        "label": "switch-edition-B",
-        "selector": "#edition",
-        "value": "B",
-        "nodeBefore": 1797050003841,
-        "nodeAfter": 1797050003858
-      },
-      {
-        "label": "select-target-70",
-        "selector": "#target",
-        "value": "70",
-        "nodeBefore": 1797050003858,
-        "nodeAfter": 1797050003874
-      },
-      {
-        "label": "seek-bar70",
-        "selector": "#seek",
-        "nodeBefore": 1797050003874,
-        "nodeAfter": 1797050003960
-      },
-      {
-        "label": "period-160",
-        "selector": "#period",
-        "value": "160",
-        "nodeBefore": 1797050004100,
-        "nodeAfter": 1797050004116
-      },
-      {
-        "label": "final-pause",
-        "selector": "#transport",
-        "nodeBefore": 1797050004727,
-        "nodeAfter": 1797050004773
-      }
-    ],
-    "main-after-maxRecordTimeErrMs": 0,
-    "main-after-placement": {
-      "offsetSpec": 80,
-      "targetEndAbs": 2096.93333333234,
-      "blockStart": 2177.7999999970198,
-      "blockEnd": 2597.89999999851,
-      "placementErrMs": 0.9,
-      "actualDuration": 420.1000000014901
-    },
-    "main-after-expectedAtBlockEnd": {
-      "pos": 65.25241666666543,
-      "beat": 65,
-      "bar": 17,
-      "beatInBar": 2
-    },
-    "main-after-recoveryFrameLatencyMs": 6,
-    "main-after-checklistReadyLatencyMs": 7.1,
-    "main-after-openOpLagMs": 15.2,
-    "main-after-atOpen": {
-      "pos": 65.29041666667287,
-      "beat": 65,
-      "bar": 17,
-      "beatInBar": 2
-    },
-    "main-after-openBeatCheckableLatencyMs": 7.1,
-    "main-after-highlightLagMs": {
-      "maxLate": 18.2,
-      "maxEarly": 5.8
-    },
-    "main-after-callbackBudget": {
-      "N": 11,
-      "chainExecuted": 9,
-      "chainRegistered": 14,
-      "vtTotalExec": 10,
-      "budget": 30
-    },
-    "window28-recordCount": 28,
-    "window28-vtDelta": {
-      "stExec": 27,
-      "siExec": 0,
-      "rafExec": 0,
-      "stReg": 28,
-      "siReg": 0,
-      "rafReg": 0
-    },
-    "window28-chainStats": {
-      "chainRegistered": 28,
-      "chainExecuted": 27,
-      "chainSuperseded": 0,
-      "blockTimersRegistered": 0,
-      "syncCalls": 28
-    },
-    "window28-windowDomRows": [
-      {
-        "beat": 64,
-        "bar": 17,
-        "b": 1,
-        "t": 960.0000000000009,
-        "kind": "advance"
-      },
-      {
-        "beat": 65,
-        "bar": 17,
-        "b": 2,
-        "t": 1199.9999999999995,
-        "kind": "advance"
-      },
-      {
-        "beat": 66,
-        "bar": 17,
-        "b": 3,
-        "t": 1439.999999999999,
-        "kind": "advance"
-      },
-      {
-        "beat": 67,
-        "bar": 17,
-        "b": 4,
-        "t": 1679.999999999999,
-        "kind": "advance"
-      },
-      {
-        "beat": 68,
-        "bar": 18,
-        "b": 1,
-        "t": 1920.0000000000005,
-        "kind": "advance"
-      },
-      {
-        "beat": 69,
-        "bar": 18,
-        "b": 2,
-        "t": 2159.9999999999995,
-        "kind": "advance"
-      },
-      {
-        "beat": 70,
-        "bar": 18,
-        "b": 3,
-        "t": 2399.999999999998,
-        "kind": "advance"
-      },
-      {
-        "beat": 71,
-        "bar": 18,
-        "b": 4,
-        "t": 2639.999999999999,
-        "kind": "advance"
-      },
-      {
-        "beat": 72,
-        "bar": 19,
-        "b": 1,
-        "t": 2880,
-        "kind": "advance"
-      },
-      {
-        "beat": 73,
-        "bar": 19,
-        "b": 2,
-        "t": 3119.999999999998,
-        "kind": "advance"
-      },
-      {
-        "beat": 74,
-        "bar": 19,
-        "b": 3,
-        "t": 3359.999999999999,
-        "kind": "advance"
-      },
-      {
-        "beat": 75,
-        "bar": 19,
-        "b": 4,
-        "t": 3600,
-        "kind": "advance"
-      },
-      {
-        "beat": 76,
-        "bar": 20,
-        "b": 1,
-        "t": 3839.999999999999,
-        "kind": "advance"
-      },
-      {
-        "beat": 77,
-        "bar": 20,
-        "b": 2,
-        "t": 4080,
-        "kind": "advance"
-      },
-      {
-        "beat": 78,
-        "bar": 20,
-        "b": 3,
-        "t": 4319.999999999999,
-        "kind": "advance"
-      },
-      {
-        "beat": 79,
-        "bar": 20,
-        "b": 4,
-        "t": 4559.999999999999,
-        "kind": "advance"
-      },
-      {
-        "beat": 80,
-        "bar": 21,
-        "b": 1,
-        "t": 4800,
-        "kind": "advance"
-      },
-      {
-        "beat": 81,
-        "bar": 21,
-        "b": 2,
-        "t": 5039.999999999999,
-        "kind": "advance"
-      },
-      {
-        "beat": 82,
-        "bar": 21,
-        "b": 3,
-        "t": 5280,
-        "kind": "advance"
-      },
-      {
-        "beat": 83,
-        "bar": 21,
-        "b": 4,
-        "t": 5520,
-        "kind": "advance"
-      },
-      {
-        "beat": 84,
-        "bar": 22,
-        "b": 1,
-        "t": 5759.999999999999,
-        "kind": "advance"
-      },
-      {
-        "beat": 85,
-        "bar": 22,
-        "b": 2,
-        "t": 5999.999999999998,
-        "kind": "advance"
-      },
-      {
-        "beat": 86,
-        "bar": 22,
-        "b": 3,
-        "t": 6239.999999999999,
-        "kind": "advance"
-      },
-      {
-        "beat": 87,
-        "bar": 22,
-        "b": 4,
-        "t": 6480,
-        "kind": "advance"
-      }
-    ],
-    "window28-visible": [
-      {
-        "beat": 64,
-        "bar": 17,
-        "b": 1,
-        "t": 960
-      },
-      {
-        "beat": 65,
-        "bar": 17,
-        "b": 2,
-        "t": 1200
-      },
-      {
-        "beat": 66,
-        "bar": 17,
-        "b": 3,
-        "t": 1440
-      },
-      {
-        "beat": 67,
-        "bar": 17,
-        "b": 4,
-        "t": 1680
-      },
-      {
-        "beat": 68,
-        "bar": 18,
-        "b": 1,
-        "t": 1920
-      },
-      {
-        "beat": 69,
-        "bar": 18,
-        "b": 2,
-        "t": 2160
-      },
-      {
-        "beat": 70,
-        "bar": 18,
-        "b": 3,
-        "t": 2400
-      },
-      {
-        "beat": 71,
-        "bar": 18,
-        "b": 4,
-        "t": 2640
-      },
-      {
-        "beat": 72,
-        "bar": 19,
-        "b": 1,
-        "t": 2880
-      },
-      {
-        "beat": 73,
-        "bar": 19,
-        "b": 2,
-        "t": 3120
-      },
-      {
-        "beat": 74,
-        "bar": 19,
-        "b": 3,
-        "t": 3360
-      },
-      {
-        "beat": 75,
-        "bar": 19,
-        "b": 4,
-        "t": 3600
-      },
-      {
-        "beat": 76,
-        "bar": 20,
-        "b": 1,
-        "t": 3840
-      },
-      {
-        "beat": 77,
-        "bar": 20,
-        "b": 2,
-        "t": 4080
-      },
-      {
-        "beat": 78,
-        "bar": 20,
-        "b": 3,
-        "t": 4320
-      },
-      {
-        "beat": 79,
-        "bar": 20,
-        "b": 4,
-        "t": 4560
-      },
-      {
-        "beat": 80,
-        "bar": 21,
-        "b": 1,
-        "t": 4800
-      },
-      {
-        "beat": 81,
-        "bar": 21,
-        "b": 2,
-        "t": 5040
-      },
-      {
-        "beat": 82,
-        "bar": 21,
-        "b": 3,
-        "t": 5280
-      },
-      {
-        "beat": 83,
-        "bar": 21,
-        "b": 4,
-        "t": 5520
-      },
-      {
-        "beat": 84,
-        "bar": 22,
-        "b": 1,
-        "t": 5760
-      },
-      {
-        "beat": 85,
-        "bar": 22,
-        "b": 2,
-        "t": 6000
-      },
-      {
-        "beat": 86,
-        "bar": 22,
-        "b": 3,
-        "t": 6240
-      },
-      {
-        "beat": 87,
-        "bar": 22,
-        "b": 4,
-        "t": 6480
-      }
-    ],
-    "window28-callbackBudget": {
-      "N": 28,
-      "chainExecuted": 27,
-      "vtTotalExec": 27,
-      "budget": 64
-    }
+    ]
   },
   "checks": [
     {
-      "scenario": "main-before",
-      "name": "无页面错误",
+      "scenario": "A",
+      "name": "op0 全谱同音数 = 415",
       "pass": true,
       "detail": {
-        "pageErrors": [],
-        "consoleErrors": []
+        "dom": 415,
+        "ref": 415
       }
     },
     {
-      "scenario": "main-before",
-      "name": "ops 操作序列完整",
-      "pass": true,
-      "detail": [
-        "start@811",
-        "pause@1525",
-        "resume@1894",
-        "period@2079",
-        "block-arm@2087",
-        "block-start@2102",
-        "block-end@2522",
-        "checklist-open@2565",
-        "edition@2703",
-        "seek@2783",
-        "period@2983",
-        "pause@3623"
-      ]
-    },
-    {
-      "scenario": "main-before",
-      "name": "核对单记录与参考时序逐条一致（时间误差≤20ms）",
-      "pass": true,
-      "detail": null
-    },
-    {
-      "scenario": "main-before",
-      "name": "拍首时间解析误差实际 < 5ms（同钟解析）",
-      "pass": true,
-      "detail": {
-        "maxTimeErr": 0
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "存在 420ms 阻塞区间记录",
-      "pass": true,
-      "detail": {
-        "startAbs": 2101.5999999940395,
-        "endAbs": 2521.5999999940395,
-        "durationMs": 420,
-        "actualDurationMs": 420
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "阻塞起点相对第16小节末拍结束为 -80ms（容差 70ms）",
-      "pass": true,
-      "detail": {
-        "placementErr": 0.3
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "前阻塞确实始于末拍结束之前",
-      "pass": true,
-      "detail": {
-        "start": 2101.5999999940395,
-        "end": 2181.333333318433
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "恢复后引擎提交的首个画面=出画时实际演奏拍且 120ms 内",
-      "pass": true,
-      "detail": {
-        "firstRecoveryFrame": {
-          "beat": 64,
-          "wall": 2540.89999999851
-        },
-        "frameLatency": 19.30000000447035,
-        "atEnd": {
-          "pos": 64.85066666668902,
-          "beat": 64,
-          "bar": 17,
-          "beatInBar": 1
-        }
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "恢复帧 #status 小节/拍号与出画拍一致",
-      "pass": true,
-      "detail": {
-        "frame": {
-          "beat": 64,
-          "sb": "64",
-          "bar": "17",
-          "b": "1"
-        },
-        "atEnd": {
-          "pos": 64.85066666668902,
-          "beat": 64,
-          "bar": 17,
-          "beatInBar": 1
-        }
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "恢复帧高亮小节/拍点 DOM 与出画拍一致",
-      "pass": true,
-      "detail": {
-        "activeBarDom": 17,
-        "beatInBar": 1,
-        "atEnd": {
-          "pos": 64.85066666668902,
-          "beat": 64,
-          "bar": 17,
-          "beatInBar": 1
-        }
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "恢复后谱组正确（第2组 17–32）",
-      "pass": true,
-      "detail": {
-        "groupData": "2",
-        "text": "第 2 组（小节 17–32）"
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "阻塞解除后 120ms 内核对单已可核对到解除时最新一拍",
-      "pass": true,
-      "detail": {
-        "ckLatency": 22.900000005960464,
-        "atEnd": {
-          "pos": 64.85066666668902,
-          "beat": 64,
-          "bar": 17,
-          "beatInBar": 1
-        }
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "屏幕未依次补放已经过去的拍",
-      "pass": true,
-      "detail": {
-        "replayed": []
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "打开核对单记录的末拍=打开时刻实际正在演奏的拍",
-      "pass": true,
-      "detail": {
-        "openDetail": {
-          "rowCount": 5,
-          "lastBeat": 64,
-          "lastBar": 17,
-          "lastBeatInBar": 1
-        },
-        "atOpen": {
-          "pos": 64.95891666670019,
-          "beat": 64,
-          "bar": 17,
-          "beatInBar": 1
-        }
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "打开时最新一拍在解除后 120ms 内可核对",
-      "pass": true,
-      "detail": {
-        "ckOpenLatency": 22.900000005960464,
-        "openLastBeat": 64
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "打开探针读到面板且 DOM 末行与引擎一致",
-      "pass": true,
-      "detail": {
-        "open": true,
-        "rowCount": 5,
-        "lastBeatDom": 64,
-        "lastBeatEngine": 64,
-        "pnow": 2573.2999999970198,
-        "nodeMs": 5
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "每个呈现帧的实际音符与该版谱源相符",
-      "pass": true,
-      "detail": null
-    },
-    {
-      "scenario": "main-before",
-      "name": "演奏中已切 B 且定位 70：70 小节首音为 B 更正值 0",
-      "pass": true,
-      "detail": {
-        "edition": "B",
-        "bar70Pitches": [
-          0,
-          1,
-          4,
-          7
-        ],
-        "activeBar": "71",
-        "status": "第 71 小节 / 第 1 拍 已暂停"
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "终态停在 70 组（65–80）且为暂停",
-      "pass": true,
-      "detail": {
-        "sessionStarted": true,
-        "running": false,
-        "ended": false,
-        "beat": 280,
-        "bar": 71,
-        "beatInBar": 1,
-        "frac": 0.4991249999869751,
-        "period": 160,
-        "edition": "B",
-        "targetBar": 70,
-        "originAbs": 811.1999999955297,
-        "recordCount": 11,
-        "visibleCount": 11,
-        "version": 19
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "存在且仅存在一个主动定位记录（70 小节第一拍）",
-      "pass": true,
-      "detail": [
-        {
-          "beat": 276,
-          "bar": 70,
-          "beatInBar": 1,
-          "startAbs": 2782.5999999940395,
-          "t": 1971.3999999985099,
-          "kind": "seek",
-          "seekSeq": 1,
-          "missed": false
-        }
-      ]
-    },
-    {
-      "scenario": "main-before",
-      "name": "定位之前的记录全部保留（含起点 16 小节第1拍）",
-      "pass": true,
-      "detail": {
-        "beforeCount": 6,
-        "first": {
-          "beat": 60,
-          "bar": 16,
-          "beatInBar": 1,
-          "startAbs": 811.1999999955297,
-          "t": 0,
-          "kind": "start",
-          "missed": false
-        }
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "定位没有补进越过的小节（无 中间拍记录）",
-      "pass": true,
-      "detail": {
-        "lastBeforeBeat": 65,
-        "skipped": []
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "定位后按新时钟继续（160 改速后的拍首连续）",
-      "pass": true,
-      "detail": [
-        {
-          "beat": 277,
-          "kind": "advance",
-          "t": 2252
-        },
-        {
-          "beat": 278,
-          "kind": "advance",
-          "t": 2412
-        },
-        {
-          "beat": 279,
-          "kind": "advance",
-          "t": 2572
-        },
-        {
-          "beat": 280,
-          "kind": "advance",
-          "t": 2732
-        }
-      ]
-    },
-    {
-      "scenario": "main-before",
-      "name": "核对单中主动定位单独标记且带定位标签",
-      "pass": true,
-      "detail": {
-        "seekRow": {
-          "beat": 276,
-          "bar": 70,
-          "beatInBar": 1,
-          "t": 1971.3999999985099,
-          "kind": "seek",
-          "seek": "1",
-          "missed": "0",
-          "text": "#7第 70 小节 · 第 1 拍+1971 ms主动定位"
-        },
-        "seekTagText": "主动定位"
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "核对单行数=实际条数（<24 不补空）",
-      "pass": true,
-      "detail": {
-        "dom": 11,
-        "visible": 11,
-        "panelOpen": true
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "核对单顺序/小节/拍号/类型与记录一致",
-      "pass": true,
-      "detail": [
-        {
-          "b": 60,
-          "k": "start"
-        },
-        {
-          "b": 61,
-          "k": "advance"
-        },
-        {
-          "b": 62,
-          "k": "advance"
-        },
-        {
-          "b": 63,
-          "k": "advance"
-        },
-        {
-          "b": 64,
-          "k": "advance"
-        },
-        {
-          "b": 65,
-          "k": "advance"
-        },
-        {
-          "b": 276,
-          "k": "seek"
-        },
-        {
-          "b": 277,
-          "k": "advance"
-        },
-        {
-          "b": 278,
-          "k": "advance"
-        },
-        {
-          "b": 279,
-          "k": "advance"
-        },
-        {
-          "b": 280,
-          "k": "advance"
-        }
-      ]
-    },
-    {
-      "scenario": "main-before",
-      "name": "平稳演奏高亮拍首偏差在 [-20ms, +100ms]",
-      "pass": true,
-      "detail": {
-        "bad": [],
-        "range": {
-          "maxLate": 43.9,
-          "maxEarly": 8.7
-        }
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "跟拍链实际执行回调 9 ≤ 2N+8=30",
-      "pass": true,
-      "detail": {
-        "chainRegistered": 14,
-        "chainExecuted": 9,
-        "chainSuperseded": 0,
-        "blockTimersRegistered": 1,
-        "syncCalls": 15
-      }
-    },
-    {
-      "scenario": "main-before",
-      "name": "页面全部定时/RAF 回调执行增量 10 ≤ 2N+8=30",
-      "pass": true,
-      "detail": {
-        "stReg": 15,
-        "stExec": 10,
-        "siReg": 0,
-        "siExec": 0,
-        "rafReg": 0,
-        "rafExec": 0
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "无页面错误",
-      "pass": true,
-      "detail": {
-        "pageErrors": [],
-        "consoleErrors": []
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "ops 操作序列完整",
-      "pass": true,
-      "detail": [
-        "start@729",
-        "pause@1442",
-        "resume@1809",
-        "period@1995",
-        "block-arm@2005",
-        "block-start@2178",
-        "block-end@2598",
-        "checklist-open@2613",
-        "edition@2729",
-        "seek@2795",
-        "period@2987",
-        "pause@3640"
-      ]
-    },
-    {
-      "scenario": "main-after",
-      "name": "核对单记录与参考时序逐条一致（时间误差≤20ms）",
-      "pass": true,
-      "detail": null
-    },
-    {
-      "scenario": "main-after",
-      "name": "拍首时间解析误差实际 < 5ms（同钟解析）",
-      "pass": true,
-      "detail": {
-        "maxTimeErr": 0
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "存在 420ms 阻塞区间记录",
-      "pass": true,
-      "detail": {
-        "startAbs": 2177.7999999970198,
-        "endAbs": 2597.89999999851,
-        "durationMs": 420,
-        "actualDurationMs": 420.1000000014901
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "阻塞起点相对第16小节末拍结束为 80ms（容差 70ms）",
-      "pass": true,
-      "detail": {
-        "placementErr": 0.9
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "后阻塞确实始于末拍结束之后",
-      "pass": true,
-      "detail": {
-        "start": 2177.7999999970198,
-        "end": 2096.93333333234
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "恢复后引擎提交的首个画面=出画时实际演奏拍且 120ms 内",
-      "pass": true,
-      "detail": {
-        "firstRecoveryFrame": {
-          "beat": 65,
-          "wall": 2603.89999999851
-        },
-        "frameLatency": 6,
-        "atEnd": {
-          "pos": 65.25241666666543,
-          "beat": 65,
-          "bar": 17,
-          "beatInBar": 2
-        }
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "恢复帧 #status 小节/拍号与出画拍一致",
-      "pass": true,
-      "detail": {
-        "frame": {
-          "beat": 65,
-          "sb": "65",
-          "bar": "17",
-          "b": "2"
-        },
-        "atEnd": {
-          "pos": 65.25241666666543,
-          "beat": 65,
-          "bar": 17,
-          "beatInBar": 2
-        }
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "恢复帧高亮小节/拍点 DOM 与出画拍一致",
-      "pass": true,
-      "detail": {
-        "activeBarDom": 17,
-        "beatInBar": 2,
-        "atEnd": {
-          "pos": 65.25241666666543,
-          "beat": 65,
-          "bar": 17,
-          "beatInBar": 2
-        }
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "恢复后谱组正确（第2组 17–32）",
-      "pass": true,
-      "detail": {
-        "groupData": "2",
-        "text": "第 2 组（小节 17–32）"
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "阻塞解除后 120ms 内核对单已可核对到解除时最新一拍",
-      "pass": true,
-      "detail": {
-        "ckLatency": 7.100000001490116,
-        "atEnd": {
-          "pos": 65.25241666666543,
-          "beat": 65,
-          "bar": 17,
-          "beatInBar": 2
-        }
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "屏幕未依次补放已经过去的拍",
-      "pass": true,
-      "detail": {
-        "replayed": []
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "打开核对单记录的末拍=打开时刻实际正在演奏的拍",
-      "pass": true,
-      "detail": {
-        "openDetail": {
-          "rowCount": 6,
-          "lastBeat": 65,
-          "lastBar": 17,
-          "lastBeatInBar": 2
-        },
-        "atOpen": {
-          "pos": 65.29041666667287,
-          "beat": 65,
-          "bar": 17,
-          "beatInBar": 2
-        }
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "打开时最新一拍在解除后 120ms 内可核对",
-      "pass": true,
-      "detail": {
-        "ckOpenLatency": 7.100000001490116,
-        "openLastBeat": 65
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "打开探针读到面板且 DOM 末行与引擎一致",
-      "pass": true,
-      "detail": {
-        "open": true,
-        "rowCount": 6,
-        "lastBeatDom": 65,
-        "lastBeatEngine": 65,
-        "pnow": 2645.5,
-        "nodeMs": 29
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "每个呈现帧的实际音符与该版谱源相符",
-      "pass": true,
-      "detail": null
-    },
-    {
-      "scenario": "main-after",
-      "name": "演奏中已切 B 且定位 70：70 小节首音为 B 更正值 0",
-      "pass": true,
-      "detail": {
-        "edition": "B",
-        "bar70Pitches": [
-          0,
-          1,
-          4,
-          7
-        ],
-        "activeBar": "71",
-        "status": "第 71 小节 / 第 1 拍 已暂停"
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "终态停在 70 组（65–80）且为暂停",
-      "pass": true,
-      "detail": {
-        "sessionStarted": true,
-        "running": false,
-        "ended": false,
-        "beat": 280,
-        "bar": 71,
-        "beatInBar": 1,
-        "frac": 0.5632499999832703,
-        "period": 160,
-        "edition": "B",
-        "targetBar": 70,
-        "originAbs": 729,
-        "recordCount": 11,
-        "visibleCount": 11,
-        "version": 19
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "存在且仅存在一个主动定位记录（70 小节第一拍）",
-      "pass": true,
-      "detail": [
-        {
-          "beat": 276,
-          "bar": 70,
-          "beatInBar": 1,
-          "startAbs": 2794.7999999970198,
-          "t": 2065.7999999970198,
-          "kind": "seek",
-          "seekSeq": 1,
-          "missed": false
-        }
-      ]
-    },
-    {
-      "scenario": "main-after",
-      "name": "定位之前的记录全部保留（含起点 16 小节第1拍）",
-      "pass": true,
-      "detail": {
-        "beforeCount": 6,
-        "first": {
-          "beat": 60,
-          "bar": 16,
-          "beatInBar": 1,
-          "startAbs": 729,
-          "t": 0,
-          "kind": "start",
-          "missed": false
-        }
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "定位没有补进越过的小节（无 中间拍记录）",
-      "pass": true,
-      "detail": {
-        "lastBeforeBeat": 65,
-        "skipped": []
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "定位后按新时钟继续（160 改速后的拍首连续）",
-      "pass": true,
-      "detail": [
-        {
-          "beat": 277,
-          "kind": "advance",
-          "t": 2341
-        },
-        {
-          "beat": 278,
-          "kind": "advance",
-          "t": 2501
-        },
-        {
-          "beat": 279,
-          "kind": "advance",
-          "t": 2661
-        },
-        {
-          "beat": 280,
-          "kind": "advance",
-          "t": 2821
-        }
-      ]
-    },
-    {
-      "scenario": "main-after",
-      "name": "核对单中主动定位单独标记且带定位标签",
-      "pass": true,
-      "detail": {
-        "seekRow": {
-          "beat": 276,
-          "bar": 70,
-          "beatInBar": 1,
-          "t": 2065.7999999970198,
-          "kind": "seek",
-          "seek": "1",
-          "missed": "0",
-          "text": "#7第 70 小节 · 第 1 拍+2066 ms主动定位"
-        },
-        "seekTagText": "主动定位"
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "核对单行数=实际条数（<24 不补空）",
-      "pass": true,
-      "detail": {
-        "dom": 11,
-        "visible": 11,
-        "panelOpen": true
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "核对单顺序/小节/拍号/类型与记录一致",
-      "pass": true,
-      "detail": [
-        {
-          "b": 60,
-          "k": "start"
-        },
-        {
-          "b": 61,
-          "k": "advance"
-        },
-        {
-          "b": 62,
-          "k": "advance"
-        },
-        {
-          "b": 63,
-          "k": "advance"
-        },
-        {
-          "b": 64,
-          "k": "advance"
-        },
-        {
-          "b": 65,
-          "k": "advance"
-        },
-        {
-          "b": 276,
-          "k": "seek"
-        },
-        {
-          "b": 277,
-          "k": "advance"
-        },
-        {
-          "b": 278,
-          "k": "advance"
-        },
-        {
-          "b": 279,
-          "k": "advance"
-        },
-        {
-          "b": 280,
-          "k": "advance"
-        }
-      ]
-    },
-    {
-      "scenario": "main-after",
-      "name": "平稳演奏高亮拍首偏差在 [-20ms, +100ms]",
-      "pass": true,
-      "detail": {
-        "bad": [],
-        "range": {
-          "maxLate": 18.2,
-          "maxEarly": 5.8
-        }
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "跟拍链实际执行回调 9 ≤ 2N+8=30",
-      "pass": true,
-      "detail": {
-        "chainRegistered": 14,
-        "chainExecuted": 9,
-        "chainSuperseded": 0,
-        "blockTimersRegistered": 1,
-        "syncCalls": 15
-      }
-    },
-    {
-      "scenario": "main-after",
-      "name": "页面全部定时/RAF 回调执行增量 10 ≤ 2N+8=30",
-      "pass": true,
-      "detail": {
-        "stReg": 15,
-        "stExec": 10,
-        "siReg": 0,
-        "siExec": 0,
-        "rafReg": 0,
-        "rafExec": 0
-      }
-    },
-    {
-      "scenario": "window28",
-      "name": "无页面错误",
-      "pass": true,
-      "detail": {
-        "pageErrors": [],
-        "consoleErrors": []
-      }
-    },
-    {
-      "scenario": "window28",
-      "name": "持续演奏产生至少 28 个拍首记录",
-      "pass": true,
-      "detail": {
-        "count": 28
-      }
-    },
-    {
-      "scenario": "window28",
-      "name": "28 拍时间线与参考器一致（误差≤20ms）",
-      "pass": true,
-      "detail": null
-    },
-    {
-      "scenario": "window28",
-      "name": "核对单 DOM 渲染 24 行且与记录窗口一致",
-      "pass": true,
-      "detail": {
-        "dom": [
-          {
-            "beat": 64,
-            "bar": 17,
-            "b": 1,
-            "t": 960.0000000000009,
-            "kind": "advance"
-          },
-          {
-            "beat": 65,
-            "bar": 17,
-            "b": 2,
-            "t": 1199.9999999999995,
-            "kind": "advance"
-          },
-          {
-            "beat": 66,
-            "bar": 17,
-            "b": 3,
-            "t": 1439.999999999999,
-            "kind": "advance"
-          }
-        ],
-        "domTail": [
-          {
-            "beat": 86,
-            "bar": 22,
-            "b": 3,
-            "t": 6239.999999999999,
-            "kind": "advance"
-          },
-          {
-            "beat": 87,
-            "bar": 22,
-            "b": 4,
-            "t": 6480,
-            "kind": "advance"
-          }
-        ]
-      }
-    },
-    {
-      "scenario": "window28",
-      "name": "最近24拍数量恰为 24",
-      "pass": true,
-      "detail": {
-        "n": 24,
-        "total": 28
-      }
-    },
-    {
-      "scenario": "window28",
-      "name": "窗口起点=第17小节第1拍 @960ms（第5个拍首）",
-      "pass": true,
-      "detail": {
-        "beat": 64,
-        "bar": 17,
-        "beatInBar": 1,
-        "startAbs": 1693.000000000001,
-        "t": 960.0000000000009,
-        "kind": "advance",
-        "missed": false
-      }
-    },
-    {
-      "scenario": "window28",
-      "name": "窗口止点=第22小节第4拍 @6480ms（第28个拍首）",
-      "pass": true,
-      "detail": {
-        "beat": 87,
-        "bar": 22,
-        "beatInBar": 4,
-        "startAbs": 7213,
-        "t": 6480,
-        "kind": "advance",
-        "missed": false
-      }
-    },
-    {
-      "scenario": "window28",
-      "name": "暂停后状态为已暂停且停在第28拍内（frac>0）",
-      "pass": true,
-      "detail": {
-        "sessionStarted": true,
-        "running": false,
-        "ended": false,
-        "beat": 87,
-        "bar": 22,
-        "beatInBar": 4,
-        "frac": 0.11499999997516852,
-        "period": 240,
-        "edition": "A",
-        "targetBar": 16,
-        "originAbs": 733,
-        "recordCount": 28,
-        "visibleCount": 24,
-        "version": 30
-      }
-    },
-    {
-      "scenario": "window28",
-      "name": "窗口内 24 拍全局序号连续无缺",
-      "pass": true,
-      "detail": [
-        64,
-        65,
-        66,
-        67,
-        68,
-        69,
-        70,
-        71,
-        72,
-        73,
-        74,
-        75,
-        76,
-        77,
-        78,
-        79,
-        80,
-        81,
-        82,
-        83,
-        84,
-        85,
-        86,
-        87
-      ]
-    },
-    {
-      "scenario": "window28",
-      "name": "相邻拍首间隔均为 240ms（误差≤20）",
-      "pass": true,
-      "detail": null
-    },
-    {
-      "scenario": "window28",
-      "name": "28 拍高亮时序全部满足 [-20,+100]ms",
+      "scenario": "A",
+      "name": "op0 每小节计数与参考一致",
       "pass": true,
       "detail": []
     },
     {
-      "scenario": "window28",
-      "name": "28 拍回调预算：链执行 27 ≤ 64",
+      "scenario": "A",
+      "name": "op0 状态标签/API/统计同源 (5-20@+0)",
       "pass": true,
       "detail": {
-        "chainRegistered": 28,
-        "chainExecuted": 27,
-        "chainSuperseded": 0,
-        "blockTimersRegistered": 0,
-        "syncCalls": 28
+        "apiState": {
+          "fromBar": 5,
+          "toBar": 20,
+          "shift": 0,
+          "stateKey": "5-20@+0"
+        },
+        "domState": {
+          "from": 5,
+          "to": 20,
+          "shift": 0
+        },
+        "totalState": "5-20@+0",
+        "key": "5-20@+0"
       }
     },
     {
-      "scenario": "window28",
-      "name": "28 拍页面定时器/RAF 执行增量 27 ≤ 64",
+      "scenario": "A",
+      "name": "op0 第17小节同音对编号/重叠起止一致（6 对）",
       "pass": true,
       "detail": {
-        "stExec": 27,
-        "siExec": 0,
-        "rafExec": 0,
-        "stReg": 28,
-        "siReg": 0,
-        "rafReg": 0
+        "same": true,
+        "len": 6
       }
     },
     {
-      "scenario": "static-scores",
-      "name": "两份谱均为 96 小节、每小节四拍结构数据",
+      "scenario": "A",
+      "name": "op0 第17小节详情对数 = 6",
       "pass": true,
       "detail": {
-        "A": 96,
-        "B": 96
+        "apiPairs": 6,
+        "ref": 6
       }
     },
     {
-      "scenario": "static-scores",
-      "name": "B 仅更正第 1、70 小节第一音（与 A 逐小节逐音比对）",
+      "scenario": "A",
+      "name": "op0 第65小节同音对编号/重叠起止一致（2 对）",
       "pass": true,
       "detail": {
-        "A1": 7,
-        "B1": 9,
-        "A70": 10,
-        "B70": 0
+        "same": true,
+        "len": 2
       }
     },
     {
-      "scenario": "static-scores",
-      "name": "两版 × 六组共 192 个小节的 DOM 音符与谱源逐音一致",
+      "scenario": "A",
+      "name": "op0 第65小节详情对数 = 2",
+      "pass": true,
+      "detail": {
+        "apiPairs": 2,
+        "ref": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op1 全谱同音数 = 375",
+      "pass": true,
+      "detail": {
+        "dom": 375,
+        "ref": 375
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op1 每小节计数与参考一致",
       "pass": true,
       "detail": []
     },
     {
-      "scenario": "static-scores",
-      "name": "DOM 中 B 第70小节首音=0 且位于 65–80 组",
+      "scenario": "A",
+      "name": "op1 状态标签/API/统计同源 (5-20@+2)",
       "pass": true,
       "detail": {
-        "first": 0,
-        "all": [
-          0,
-          1,
-          4,
-          7
-        ],
-        "group": "第 5 组（小节 65–80）"
+        "apiState": {
+          "fromBar": 5,
+          "toBar": 20,
+          "shift": 2,
+          "stateKey": "5-20@+2"
+        },
+        "domState": {
+          "from": 5,
+          "to": 20,
+          "shift": 2
+        },
+        "totalState": "5-20@+2",
+        "key": "5-20@+2"
       }
     },
     {
-      "scenario": "static-scores",
-      "name": "静态场景无页面错误",
+      "scenario": "A",
+      "name": "op1 第17小节同音对编号/重叠起止一致（2 对）",
       "pass": true,
       "detail": {
-        "pageErrors": [],
-        "consoleErrors": []
+        "same": true,
+        "len": 2
       }
+    },
+    {
+      "scenario": "A",
+      "name": "op1 第17小节详情对数 = 2",
+      "pass": true,
+      "detail": {
+        "apiPairs": 2,
+        "ref": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op1 第65小节同音对编号/重叠起止一致（2 对）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op1 第65小节详情对数 = 2",
+      "pass": true,
+      "detail": {
+        "apiPairs": 2,
+        "ref": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op2 全谱同音数 = 388",
+      "pass": true,
+      "detail": {
+        "dom": 388,
+        "ref": 388
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op2 每小节计数与参考一致",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "A",
+      "name": "op2 状态标签/API/统计同源 (5-20@-3)",
+      "pass": true,
+      "detail": {
+        "apiState": {
+          "fromBar": 5,
+          "toBar": 20,
+          "shift": -3,
+          "stateKey": "5-20@-3"
+        },
+        "domState": {
+          "from": 5,
+          "to": 20,
+          "shift": -3
+        },
+        "totalState": "5-20@-3",
+        "key": "5-20@-3"
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op2 第17小节同音对编号/重叠起止一致（2 对）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op2 第17小节详情对数 = 2",
+      "pass": true,
+      "detail": {
+        "apiPairs": 2,
+        "ref": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op2 第65小节同音对编号/重叠起止一致（2 对）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op2 第65小节详情对数 = 2",
+      "pass": true,
+      "detail": {
+        "apiPairs": 2,
+        "ref": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op3 全谱同音数 = 398",
+      "pass": true,
+      "detail": {
+        "dom": 398,
+        "ref": 398
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op3 每小节计数与参考一致",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "A",
+      "name": "op3 状态标签/API/统计同源 (17-32@-3)",
+      "pass": true,
+      "detail": {
+        "apiState": {
+          "fromBar": 17,
+          "toBar": 32,
+          "shift": -3,
+          "stateKey": "17-32@-3"
+        },
+        "domState": {
+          "from": 17,
+          "to": 32,
+          "shift": -3
+        },
+        "totalState": "17-32@-3",
+        "key": "17-32@-3"
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op3 第17小节同音对编号/重叠起止一致（4 对）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 4
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op3 第17小节详情对数 = 4",
+      "pass": true,
+      "detail": {
+        "apiPairs": 4,
+        "ref": 4
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op3 第65小节同音对编号/重叠起止一致（2 对）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op3 第65小节详情对数 = 2",
+      "pass": true,
+      "detail": {
+        "apiPairs": 2,
+        "ref": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op4 全谱同音数 = 390",
+      "pass": true,
+      "detail": {
+        "dom": 390,
+        "ref": 390
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op4 每小节计数与参考一致",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "A",
+      "name": "op4 状态标签/API/统计同源 (65-80@-3)",
+      "pass": true,
+      "detail": {
+        "apiState": {
+          "fromBar": 65,
+          "toBar": 80,
+          "shift": -3,
+          "stateKey": "65-80@-3"
+        },
+        "domState": {
+          "from": 65,
+          "to": 80,
+          "shift": -3
+        },
+        "totalState": "65-80@-3",
+        "key": "65-80@-3"
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op4 第17小节同音对编号/重叠起止一致（6 对）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 6
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op4 第17小节详情对数 = 6",
+      "pass": true,
+      "detail": {
+        "apiPairs": 6,
+        "ref": 6
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op4 第65小节同音对编号/重叠起止一致（2 对）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op4 第65小节详情对数 = 2",
+      "pass": true,
+      "detail": {
+        "apiPairs": 2,
+        "ref": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op5 全谱同音数 = 382",
+      "pass": true,
+      "detail": {
+        "dom": 382,
+        "ref": 382
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op5 每小节计数与参考一致",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "A",
+      "name": "op5 状态标签/API/统计同源 (65-80@+2)",
+      "pass": true,
+      "detail": {
+        "apiState": {
+          "fromBar": 65,
+          "toBar": 80,
+          "shift": 2,
+          "stateKey": "65-80@+2"
+        },
+        "domState": {
+          "from": 65,
+          "to": 80,
+          "shift": 2
+        },
+        "totalState": "65-80@+2",
+        "key": "65-80@+2"
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op5 第17小节同音对编号/重叠起止一致（6 对）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 6
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op5 第17小节详情对数 = 6",
+      "pass": true,
+      "detail": {
+        "apiPairs": 6,
+        "ref": 6
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op5 第65小节同音对编号/重叠起止一致（2 对）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op5 第65小节详情对数 = 2",
+      "pass": true,
+      "detail": {
+        "apiPairs": 2,
+        "ref": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op6 全谱同音数 = 375",
+      "pass": true,
+      "detail": {
+        "dom": 375,
+        "ref": 375
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op6 每小节计数与参考一致",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "A",
+      "name": "op6 状态标签/API/统计同源 (5-20@+2)",
+      "pass": true,
+      "detail": {
+        "apiState": {
+          "fromBar": 5,
+          "toBar": 20,
+          "shift": 2,
+          "stateKey": "5-20@+2"
+        },
+        "domState": {
+          "from": 5,
+          "to": 20,
+          "shift": 2
+        },
+        "totalState": "5-20@+2",
+        "key": "5-20@+2"
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op6 第17小节同音对编号/重叠起止一致（2 对）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op6 第17小节详情对数 = 2",
+      "pass": true,
+      "detail": {
+        "apiPairs": 2,
+        "ref": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op6 第65小节同音对编号/重叠起止一致（2 对）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op6 第65小节详情对数 = 2",
+      "pass": true,
+      "detail": {
+        "apiPairs": 2,
+        "ref": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op7 全谱同音数 = 377",
+      "pass": true,
+      "detail": {
+        "dom": 377,
+        "ref": 377
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op7 每小节计数与参考一致",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "A",
+      "name": "op7 状态标签/API/统计同源 (17-32@+2)",
+      "pass": true,
+      "detail": {
+        "apiState": {
+          "fromBar": 17,
+          "toBar": 32,
+          "shift": 2,
+          "stateKey": "17-32@+2"
+        },
+        "domState": {
+          "from": 17,
+          "to": 32,
+          "shift": 2
+        },
+        "totalState": "17-32@+2",
+        "key": "17-32@+2"
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op7 第17小节同音对编号/重叠起止一致（4 对）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 4
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op7 第17小节详情对数 = 4",
+      "pass": true,
+      "detail": {
+        "apiPairs": 4,
+        "ref": 4
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op7 第65小节同音对编号/重叠起止一致（2 对）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op7 第65小节详情对数 = 2",
+      "pass": true,
+      "detail": {
+        "apiPairs": 2,
+        "ref": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op8 全谱同音数 = 415",
+      "pass": true,
+      "detail": {
+        "dom": 415,
+        "ref": 415
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op8 每小节计数与参考一致",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "A",
+      "name": "op8 状态标签/API/统计同源 (5-20@+0)",
+      "pass": true,
+      "detail": {
+        "apiState": {
+          "fromBar": 5,
+          "toBar": 20,
+          "shift": 0,
+          "stateKey": "5-20@+0"
+        },
+        "domState": {
+          "from": 5,
+          "to": 20,
+          "shift": 0
+        },
+        "totalState": "5-20@+0",
+        "key": "5-20@+0"
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op8 第17小节同音对编号/重叠起止一致（6 对）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 6
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op8 第17小节详情对数 = 6",
+      "pass": true,
+      "detail": {
+        "apiPairs": 6,
+        "ref": 6
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op8 第65小节同音对编号/重叠起止一致（2 对）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "op8 第65小节详情对数 = 2",
+      "pass": true,
+      "detail": {
+        "apiPairs": 2,
+        "ref": 2
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "第17小节跨小节持续音 first-held/second-held 构成同音",
+      "pass": true,
+      "detail": {
+        "firstId": "first-held",
+        "secondId": "second-held",
+        "pitch": 63,
+        "overlapStart": 255,
+        "overlapEnd": 260
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "恰好相接的两音（first-touched 收 / second-short 起于 1027）不算同音",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "A",
+      "name": "第65小节真正同时发声 first-short/second-short 构成同音（65–80,+2）",
+      "pass": true,
+      "detail": {
+        "firstId": "first-short",
+        "secondId": "second-short",
+        "pitch": 67,
+        "overlapStart": 1027,
+        "overlapEnd": 1031
+      }
+    },
+    {
+      "scenario": "A",
+      "name": "第65小节 −3 时 first-short/second-short 因音高不同不算同音",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "A",
+      "name": "第65小节八度音（first-octave 79）在 +0 下不被标为同音",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "A",
+      "name": "第65小节八度音（first-octave 79）在 +2 下不被标为同音",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "A",
+      "name": "第65小节八度音（first-octave 79）在 -3 下不被标为同音",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "A",
+      "name": "跨页音 1-32-8 仅显示落在本页内的部分（510–512）且标记裁切",
+      "pass": true,
+      "detail": {
+        "clipped": {
+          "start": 510,
+          "end": 512,
+          "cls": "roll-note first clip-end"
+        },
+        "clippedFull": {
+          "fullEnd": 516,
+          "fullStart": 510
+        }
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op0 提交后结果只对应最后一次设置（5-20@+0）",
+      "pass": true,
+      "detail": {
+        "got": [
+          5,
+          20,
+          0
+        ],
+        "totalState": "5-20@+0",
+        "key": "5-20@+0"
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op0 150ms 内完整结果可读（同音=415）",
+      "pass": true,
+      "detail": {
+        "snap": {
+          "total": 415,
+          "totalState": "5-20@+0",
+          "fromBar": 5,
+          "toBar": 20,
+          "shift": 0,
+          "barsLen": 96,
+          "barsSum": 442,
+          "detState": {
+            "bar": 17,
+            "pairs": 6
+          }
+        },
+        "readMs": 6,
+        "refTotal": 415,
+        "refBar17": 6
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op1 提交后结果只对应最后一次设置（5-20@+2）",
+      "pass": true,
+      "detail": {
+        "got": [
+          5,
+          20,
+          2
+        ],
+        "totalState": "5-20@+2",
+        "key": "5-20@+2"
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op1 150ms 内完整结果可读（同音=375）",
+      "pass": true,
+      "detail": {
+        "snap": {
+          "total": 375,
+          "totalState": "5-20@+2",
+          "fromBar": 5,
+          "toBar": 20,
+          "shift": 2,
+          "barsLen": 96,
+          "barsSum": 399,
+          "detState": {
+            "bar": 17,
+            "pairs": 2
+          }
+        },
+        "readMs": 4,
+        "refTotal": 375,
+        "refBar17": 2
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op2 提交后结果只对应最后一次设置（5-20@-3）",
+      "pass": true,
+      "detail": {
+        "got": [
+          5,
+          20,
+          -3
+        ],
+        "totalState": "5-20@-3",
+        "key": "5-20@-3"
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op2 150ms 内完整结果可读（同音=388）",
+      "pass": true,
+      "detail": {
+        "snap": {
+          "total": 388,
+          "totalState": "5-20@-3",
+          "fromBar": 5,
+          "toBar": 20,
+          "shift": -3,
+          "barsLen": 96,
+          "barsSum": 413,
+          "detState": {
+            "bar": 17,
+            "pairs": 2
+          }
+        },
+        "readMs": 4,
+        "refTotal": 388,
+        "refBar17": 2
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op3 提交后结果只对应最后一次设置（17-32@-3）",
+      "pass": true,
+      "detail": {
+        "got": [
+          17,
+          32,
+          -3
+        ],
+        "totalState": "17-32@-3",
+        "key": "17-32@-3"
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op3 150ms 内完整结果可读（同音=398）",
+      "pass": true,
+      "detail": {
+        "snap": {
+          "total": 398,
+          "totalState": "17-32@-3",
+          "fromBar": 17,
+          "toBar": 32,
+          "shift": -3,
+          "barsLen": 96,
+          "barsSum": 425,
+          "detState": {
+            "bar": 17,
+            "pairs": 4
+          }
+        },
+        "readMs": 4,
+        "refTotal": 398,
+        "refBar17": 4
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op4 提交后结果只对应最后一次设置（65-80@-3）",
+      "pass": true,
+      "detail": {
+        "got": [
+          65,
+          80,
+          -3
+        ],
+        "totalState": "65-80@-3",
+        "key": "65-80@-3"
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op4 150ms 内完整结果可读（同音=390）",
+      "pass": true,
+      "detail": {
+        "snap": {
+          "total": 390,
+          "totalState": "65-80@-3",
+          "fromBar": 65,
+          "toBar": 80,
+          "shift": -3,
+          "barsLen": 96,
+          "barsSum": 414,
+          "detState": {
+            "bar": 17,
+            "pairs": 6
+          }
+        },
+        "readMs": 4,
+        "refTotal": 390,
+        "refBar17": 6
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op5 提交后结果只对应最后一次设置（65-80@+2）",
+      "pass": true,
+      "detail": {
+        "got": [
+          65,
+          80,
+          2
+        ],
+        "totalState": "65-80@+2",
+        "key": "65-80@+2"
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op5 150ms 内完整结果可读（同音=382）",
+      "pass": true,
+      "detail": {
+        "snap": {
+          "total": 382,
+          "totalState": "65-80@+2",
+          "fromBar": 65,
+          "toBar": 80,
+          "shift": 2,
+          "barsLen": 96,
+          "barsSum": 408,
+          "detState": {
+            "bar": 17,
+            "pairs": 6
+          }
+        },
+        "readMs": 4,
+        "refTotal": 382,
+        "refBar17": 6
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op6 提交后结果只对应最后一次设置（5-20@+2）",
+      "pass": true,
+      "detail": {
+        "got": [
+          5,
+          20,
+          2
+        ],
+        "totalState": "5-20@+2",
+        "key": "5-20@+2"
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op6 150ms 内完整结果可读（同音=375）",
+      "pass": true,
+      "detail": {
+        "snap": {
+          "total": 375,
+          "totalState": "5-20@+2",
+          "fromBar": 5,
+          "toBar": 20,
+          "shift": 2,
+          "barsLen": 96,
+          "barsSum": 399,
+          "detState": {
+            "bar": 17,
+            "pairs": 2
+          }
+        },
+        "readMs": 4,
+        "refTotal": 375,
+        "refBar17": 2
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op7 提交后结果只对应最后一次设置（17-32@+2）",
+      "pass": true,
+      "detail": {
+        "got": [
+          17,
+          32,
+          2
+        ],
+        "totalState": "17-32@+2",
+        "key": "17-32@+2"
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op7 150ms 内完整结果可读（同音=377）",
+      "pass": true,
+      "detail": {
+        "snap": {
+          "total": 377,
+          "totalState": "17-32@+2",
+          "fromBar": 17,
+          "toBar": 32,
+          "shift": 2,
+          "barsLen": 96,
+          "barsSum": 402,
+          "detState": {
+            "bar": 17,
+            "pairs": 4
+          }
+        },
+        "readMs": 4,
+        "refTotal": 377,
+        "refBar17": 4
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op8 提交后结果只对应最后一次设置（5-20@+0）",
+      "pass": true,
+      "detail": {
+        "got": [
+          5,
+          20,
+          0
+        ],
+        "totalState": "5-20@+0",
+        "key": "5-20@+0"
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速 op8 150ms 内完整结果可读（同音=415）",
+      "pass": true,
+      "detail": {
+        "snap": {
+          "total": 415,
+          "totalState": "5-20@+0",
+          "fromBar": 5,
+          "toBar": 20,
+          "shift": 0,
+          "barsLen": 96,
+          "barsSum": 442,
+          "detState": {
+            "bar": 17,
+            "pairs": 6
+          }
+        },
+        "readMs": 5,
+        "refTotal": 415,
+        "refBar17": 6
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速序列结束：最终总数 = 参考（415）",
+      "pass": true,
+      "detail": {
+        "dom": 415,
+        "ref": 415
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "快速序列结束：每小节计数与参考一致",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "B",
+      "name": "快速序列结束：状态标签为最后一次设置 5–20 原调",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "B",
+      "name": "100ms 连续提交后最终页面只呈现 5–20 原调结果",
+      "pass": true,
+      "detail": {
+        "apiState": {
+          "fromBar": 5,
+          "toBar": 20,
+          "shift": 0,
+          "stateKey": "5-20@+0"
+        },
+        "totalState": "5-20@+0"
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "会话累计送入判定 ≤ 5900",
+      "pass": true,
+      "detail": {
+        "sessionFed": 811
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "当前保留候选 ≤ 3200",
+      "pass": true,
+      "detail": {
+        "retained": 811
+      }
+    },
+    {
+      "scenario": "B",
+      "name": "无超限拒绝",
+      "pass": true,
+      "detail": {
+        "rejected": 0
+      }
+    },
+    {
+      "scenario": "C",
+      "name": "首次完整统计记入 byKind（1 次，送入 = 533）",
+      "pass": true,
+      "detail": {
+        "actions": 1,
+        "fed": 533,
+        "reused": 0
+      }
+    },
+    {
+      "scenario": "C",
+      "name": "首次完整统计真实结果出现时间 < 150ms",
+      "pass": true,
+      "detail": {
+        "kind": "first-full",
+        "fed": 533,
+        "reused": 0,
+        "pairs": 415,
+        "resultMs": 6,
+        "stateKey": "5-20@+0"
+      }
+    },
+    {
+      "scenario": "C",
+      "name": "连续改移调累计送入 = 44+55（byKind.retune.fed=99）",
+      "pass": true,
+      "detail": {
+        "actions": 2,
+        "fed": 99,
+        "reused": 892
+      }
+    },
+    {
+      "scenario": "C",
+      "name": "连续改移调两次动作均计入（actions=2）",
+      "pass": true,
+      "detail": {
+        "actions": 2,
+        "fed": 99,
+        "reused": 892
+      }
+    },
+    {
+      "scenario": "C",
+      "name": "整段跨页移动累计送入 = 42+54（byKind.move-window.fed=96）",
+      "pass": true,
+      "detail": {
+        "actions": 2,
+        "fed": 96,
+        "reused": 915
+      }
+    },
+    {
+      "scenario": "C",
+      "name": "三类动作都各自记录",
+      "pass": true,
+      "detail": {
+        "first-full": {
+          "actions": 1,
+          "fed": 533,
+          "reused": 0
+        },
+        "retune": {
+          "actions": 2,
+          "fed": 99,
+          "reused": 892
+        },
+        "move-window": {
+          "actions": 2,
+          "fed": 96,
+          "reused": 915
+        }
+      }
+    },
+    {
+      "scenario": "C",
+      "name": "所有动作真实结果出现时间 < 150ms",
+      "pass": true,
+      "detail": {
+        "slowestMs": 6
+      }
+    },
+    {
+      "scenario": "D",
+      "name": "第17小节详情表与本小节统计一致",
+      "pass": true,
+      "detail": {
+        "dom": 4,
+        "ref": 4
+      }
+    },
+    {
+      "scenario": "D",
+      "name": "第17小节卷帘含两声部真实起止（跨小节持续音被裁到本页/本小节存在）",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "D",
+      "name": "第65小节同音对与参考一致（65–80,+2）",
+      "pass": true,
+      "detail": {
+        "same": true,
+        "len": 2
+      }
+    },
+    {
+      "scenario": "D",
+      "name": "第65小节真正同音 first-short/second-short 已标出",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "D",
+      "name": "点击第17小节后详情切到第17小节且计数=全谱统计",
+      "pass": true,
+      "detail": {
+        "clicked": {
+          "header": "第 17 小节 · 本页 17–32本小节 6 对← 上一页下一页 →",
+          "barCount": 6,
+          "bar": 17
+        },
+        "ref": 6
+      }
+    },
+    {
+      "scenario": "D",
+      "name": "状态标签显示 65–80 +2（唯一结果）",
+      "pass": true,
+      "detail": "第二声部 65–80 小节 +2 半音 · 整段跨页移动"
     }
   ]
 }

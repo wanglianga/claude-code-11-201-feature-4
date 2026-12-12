@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-# 乐团排练谱台 —— 多阶段构建：Node 构建发布版，nginx 托管静态 dist。
+# 双声部同音复核 —— 多阶段构建：Node 构建发布版，nginx 托管静态 dist。
 # 构建上下文为项目根目录：docker compose up --build
 FROM node:22-alpine AS build
 WORKDIR /app
@@ -11,8 +11,7 @@ ARG NPM_REGISTRY=https://registry.npmmirror.com
 ENV npm_config_registry=${NPM_REGISTRY} \
     PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1
 
-# 先拷依赖清单以利用层缓存。
-# vite / @vitejs/plugin-react / react 均在 dependencies 中，
+# 先拷依赖清单以利用层缓存。vite / @vitejs/plugin-react / react 均在 dependencies 中，
 # 因此 --omit=dev 即可完成发布构建，且不会安装 Playwright（验收脚本不进镜像）。
 COPY package.json package-lock.json ./
 RUN npm ci --omit=dev --no-audit --no-fund

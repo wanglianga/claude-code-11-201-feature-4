@@ -1,15 +1,15 @@
 {
-  "name": "rehearsal-score-workbench",
+  "name": "duet-unison-review",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "乐团排练谱台 — 基于排练时钟的 React/TypeScript/Vite 谱台入口",
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vite build --base ./ --target esnext",
     "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
     "typecheck": "tsc --noEmit",
-    "verify": "node scripts/verify.mjs"
+    "verify": "node scripts/verify.mjs",
+    "reference": "node scripts/reference.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "4.4.1",
@@ -18,9 +18,10 @@
     "vite": "6.3.5"
   },
   "devDependencies": {
-    "@types/react": "19.1.12",
-    "@types/react-dom": "19.1.9",
-    "playwright": "1.65.1",
-    "typescript": "5.6.3"
-  }
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "playwright": "^1.65.1",
+    "typescript": "^5.6.3"
+  },
+  "description": "双声部同音复核 —— 随题排练谱台上的两声部同音判定与谱面核对"
 }
